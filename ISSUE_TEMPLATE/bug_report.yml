@@ -1,0 +1,44 @@
+name: Bug Report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include your benchmark output. Without data, we can't help.
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: "macOS 14.2 / Ubuntu 22.04 / Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: arch
+    attributes:
+      label: CPU Architecture
+      placeholder: "Apple M2 / Intel i7-12700K / AMD Ryzen 9"
+    validations:
+      required: true
+  - type: input
+    id: accuracy
+    attributes:
+      label: Accuracy
+      placeholder: "85/100 (85.0%)"
+    validations:
+      required: true
+  - type: textarea
+    id: analyzer
+    attributes:
+      label: Analyzer Output
+      description: Paste the full output of python3 analyze.py
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened vs what you expected
+    validations:
+      required: true

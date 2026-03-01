@@ -1,0 +1,49 @@
+name: Benchmark Result
+description: Share results from a new platform
+labels: [benchmark, data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us map the organism's behavior across substrates.
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: "macOS 15.1 / Ubuntu 24.04 / Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: arch
+    attributes:
+      label: CPU Architecture
+      placeholder: "Apple M3 Pro / Intel i9-14900K / AMD Ryzen 7 7800X3D"
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      placeholder: "32GB DDR5"
+    validations:
+      required: true
+  - type: input
+    id: accuracy
+    attributes:
+      label: Final Accuracy
+      placeholder: "93/100 (93.0%)"
+    validations:
+      required: true
+  - type: textarea
+    id: analyzer
+    attributes:
+      label: Full Analyzer Output
+      description: Paste the full output of python3 analyze.py
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything unusual about the run or environment
